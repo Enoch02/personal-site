@@ -1,0 +1,31 @@
+/* Site shell */
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: var(--pico-spacing);
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  background-color: var(--pico-background-color);
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+.site-header {
+  margin-bottom: var(--pico-spacing);
+  border-bottom: 1px solid var(--pico-muted-border-color);
+}
+
+nav [aria-current="page"] {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+}
+
+.site-footer {
+  margin-top: var(--pico-spacing);
+  padding-block: var(--pico-spacing);
+  border-top: 1px solid var(--pico-muted-border-color);
+}
