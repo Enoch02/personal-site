@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Add this line after deployment with the final URL:
+# Sitemap: https://<project>.pages.dev/sitemap.xml
